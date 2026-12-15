@@ -70,3 +70,12 @@ cast call <CONTRACT_ADDRESS> "tokenURI(uint256)(string)" 1 --rpc-url base
 ```
 
 Then open the contract on OpenSea (Base) and your avatar shows up as token #1.
+
+## How this was built
+
+This project was built with AI assistance (Claude Code). The AI helped generate
+the pixel art, write the contract, tests and deploy script, and guide the deployment.
+
+My part: directing the design, reviewing the code, running the tests, managing the
+deployer wallet and keys, deploying to Base mainnet, transferring the token,
+and verifying the source on Basescan.
