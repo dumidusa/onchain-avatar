@@ -5,6 +5,21 @@ No IPFS, no server: `tokenURI()` builds the JSON metadata and the SVG inside the
 
 ![avatar](art/rendered-from-chain.png)
 
+## Deployed
+
+| | |
+|--|--|
+| Network | Base mainnet (chain 8453) |
+| Contract | [`0xf49c52147F69912d7e8c6fb469fA28BB64c9100B`](https://basescan.org/address/0xf49c52147F69912d7e8c6fb469fA28BB64c9100B) |
+| Token #1 | [View on OpenSea](https://opensea.io/assets/base/0xf49c52147F69912d7e8c6fb469fA28BB64c9100B/1) |
+| Owner | `0x0f7AbfE1C2cb81018667aA2dC8EC292384229728` |
+
+Read the art straight from the chain:
+
+```bash
+cast call 0xf49c52147F69912d7e8c6fb469fA28BB64c9100B "svg()(string)" --rpc-url https://mainnet.base.org
+```
+
 ## How it works
 
 ```text
