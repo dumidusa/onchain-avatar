@@ -12,7 +12,8 @@ No IPFS, no server: `tokenURI()` builds the JSON metadata and the SVG inside the
 | Network | Base mainnet (chain 8453) |
 | Contract | [`0xf49c52147F69912d7e8c6fb469fA28BB64c9100B`](https://basescan.org/address/0xf49c52147F69912d7e8c6fb469fA28BB64c9100B) |
 | Token #1 | [View on OpenSea](https://opensea.io/assets/base/0xf49c52147F69912d7e8c6fb469fA28BB64c9100B/1) |
-| Owner | `0x0f7AbfE1C2cb81018667aA2dC8EC292384229728` |
+| Token #1 holder | `0x2FE5B386e7c799d6ACd7bC47568277fcF4D0624F` |
+| Contract owner (mint rights, used up) | `0x0f7AbfE1C2cb81018667aA2dC8EC292384229728` |
 
 Read the art straight from the chain:
 
